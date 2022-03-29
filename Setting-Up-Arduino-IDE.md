@@ -13,7 +13,7 @@
 
 - Wait for everything to finalize
 - Go to **Tools > Board: > Board Manager...**
-- In the search box enter `Seed SAMD Boards`
+- In the search box enter `Seeed SAMD Boards`
 - Click **Install**
 
 ### Step 3:
