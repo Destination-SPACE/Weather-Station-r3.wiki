@@ -33,3 +33,9 @@
 - Make sure the remaining settings are as shown below
 
 ![](https://github.com/Destination-SPACE/Weather-Station-r3/blob/main/assets/tools.PNG)
+
+## Uploading Code using Arduino IDE
+- Open the program you would like to upload
+- Click the teal arrow near the top left to upload your code
+- Wait for the code to compile and upload. This will open your file manager and close it.
+- Once your OLED display is reading weather data you can unplug your weather station.
