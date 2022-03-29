@@ -8,7 +8,9 @@
 - Go to **File > Preferences**
 - In the text box next to **Additional Board Manager URLs** copy and paste the following URL and click the **OK** button
 `https://files.seeedstudio.com/arduino/package_seeeduino_boards_index.json`
+
 ![](https://github.com/Destination-SPACE/Weather-Station-r3/blob/main/assets/boardManagers.PNG)
+
 - Wait for everything to finalize
 - Go to **Tools > Board: > Board Manager...**
 - In the search box enter `Seed SAMD Boards`
@@ -16,7 +18,9 @@
 
 ### Step 3:
 - Go to **Sketch > Include Libraries > Manage Libraries...**
+
 ![](https://github.com/Destination-SPACE/Weather-Station-r3/blob/main/assets/libraryManager.PNG)
+
 - In the search box enter `Adafruit SSD1306`
 - Click **Install**. (If prompted to install associated libraries click install all)
 - In the search box enter `Adafruit BME280 Library`
@@ -27,4 +31,5 @@
 - Go to **Tools > Board: > Seeed SAMD > Seeeduino XIAO**
 - Go to **Tools > Port** and select available COM port
 - Make sure the remaining settings are as shown below
+
 ![](https://github.com/Destination-SPACE/Weather-Station-r3/blob/main/assets/tools.PNG)
