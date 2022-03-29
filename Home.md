@@ -4,7 +4,7 @@ The Destination Weather Station is an Arduino compatible weather station kit tha
 ## Getting Started
 - Read the [Assembly Instructions](https://github.com/Destination-SPACE/Weather-Station-r3/blob/main/documents/03_12_22_AssemblyInstructions.pdf) document
 - Assemble Weather Station
-- Follow [Software Setup]() guide
+- Follow [Software Setup](https://github.com/Destination-SPACE/Weather-Station-r3/wiki/Software-Setup) guide
 - Connect Weather Station to computer
 - Upload software
 - Collect data!
