@@ -9,4 +9,3 @@ PlatformIO is a capable extension for Microsoft's Visual Studio Code. This exten
 
 ### Step 2:
 - Open code folder in Visual Studio Code
-- 
