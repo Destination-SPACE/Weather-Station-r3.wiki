@@ -1,4 +1,4 @@
 # Wiki
-* ### [Home]()
-* ### [Software setup]()
+* ### [Home](https://github.com/Destination-SPACE/Weather-Station-r3/wiki)
+* ### [Software setup](https://github.com/Destination-SPACE/Weather-Station-r3/wiki/Software-Setup)
 * ### 
