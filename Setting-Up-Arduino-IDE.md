@@ -22,7 +22,9 @@
 ![](https://github.com/Destination-SPACE/Weather-Station-r3/blob/main/assets/libraryManager.PNG)
 
 - In the search box enter `Adafruit SSD1306`
-- Click **Install**. (If prompted to install associated libraries click install all)
+- Click **Install**
+- In the search box enter `Adafruit GFX`
+- Click **Install**
 - In the search box enter `Adafruit BME280 Library`
 - Click **Install**
 
