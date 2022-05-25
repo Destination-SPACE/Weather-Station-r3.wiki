@@ -7,3 +7,4 @@
 * ### [Assembly](https://github.com/Destination-SPACE/Weather-Station-r3/wiki/Assembly)
    * [Soldering](https://github.com/Destination-SPACE/Weather-Station-r3/wiki/Soldering-Assembly)
    * [Solderless](https://github.com/Destination-SPACE/Weather-Station-r3/wiki/Solderless-Assembly)
+* ### [Troubleshooting](https://github.com/Destination-SPACE/Weather-Station-r3/wiki/Troubleshooting-Tips)
