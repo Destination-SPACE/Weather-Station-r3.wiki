@@ -6,6 +6,7 @@
 ### Step 2:
 - Open Arduino IDE
 - Go to **File > Preferences**
+- Uncheck the **Check for updates on startup** button
 - In the text box next to **Additional Board Manager URLs** copy and paste the following URL and click the **OK** button
 `https://files.seeedstudio.com/arduino/package_seeeduino_boards_index.json`
 
