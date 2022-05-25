@@ -28,6 +28,8 @@
 - Click **Install**
 - In the search box enter `Adafruit BME280 Library`
 - Click **Install**
+- In the search box enter `Adafruit Unified Sensor`
+- Click **Install**
 
 ### Step 4:
 - Plug Weather Station into computer with USB-C cable
